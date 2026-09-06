@@ -1,0 +1,1120 @@
+/* =========================================================
+   🌍 موقع السفر والمغامرات
+   التصميم الموحد لجميع صفحات الموقع
+   ========================================================= */
+
+
+/* =========================
+   الإعدادات العامة
+   ========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: auto;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+
+    font-family: Tahoma, Arial, sans-serif;
+
+    background: #f4f8fb;
+
+    color: #263746;
+
+    line-height: 1.8;
+
+    direction: rtl;
+}
+
+
+/* =========================
+   العناوين
+   ========================= */
+
+h1 {
+    color: #123b5d;
+
+    font-size: 38px;
+
+    font-weight: bold;
+
+    text-align: center;
+
+    margin: 30px auto;
+}
+
+h2 {
+    color: #176b87;
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+    text-align: center;
+}
+
+h3 {
+    color: #176b87;
+}
+
+
+/* =========================
+   القائمة الرئيسية
+   ========================= */
+
+.menu {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 18px;
+
+    width: 100%;
+
+    padding: 16px 25px;
+
+    background: white;
+
+    border-bottom: 1px solid #dce7ed;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.menu a {
+    display: inline-block;
+
+    min-width: 155px;
+
+    padding: 11px 25px;
+
+    color: white;
+
+    background: linear-gradient(
+        135deg,
+        #176b87,
+        #2a9d8f
+    );
+
+    border-radius: 30px;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    font-size: 16px;
+
+    font-weight: bold;
+}
+
+
+/* =========================
+   الصفحة الرئيسية
+   ========================= */
+
+.main {
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: 40px auto;
+
+    padding: 45px 35px;
+
+    text-align: center;
+
+    background: white;
+
+    border-radius: 25px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+.main p {
+    max-width: 900px;
+
+    margin: 15px auto;
+
+    color: #546e7a;
+
+    font-size: 18px;
+
+    line-height: 2;
+}
+
+
+/* =========================
+   عناوين الأقسام
+   ========================= */
+
+.Services h2,
+.pictures h2,
+.Q h2,
+.v h2,
+.t h1,
+.j h1 {
+
+    width: fit-content;
+
+    min-width: 230px;
+
+    margin: 40px auto 25px;
+
+    padding: 13px 32px;
+
+    color: white;
+
+    background: linear-gradient(
+        135deg,
+        #176b87,
+        #2a9d8f
+    );
+
+    border-radius: 50px;
+
+    text-align: center;
+
+    font-size: 24px;
+}
+
+
+/* =========================
+   الأقسام
+   ========================= */
+
+.Q,
+.n,
+.t,
+.pictures,
+.v {
+
+    width: 90%;
+
+    max-width: 1100px;
+
+    margin: 30px auto;
+
+    text-align: center;
+}
+
+
+/* =========================
+   النصوص
+   ========================= */
+
+.Q p,
+.n p,
+.t p,
+.j p {
+
+    width: 100%;
+
+    max-width: 1000px;
+
+    margin: 20px auto;
+
+    padding: 25px;
+
+    background: white;
+
+    border-radius: 18px;
+
+    color: #455a64;
+
+    text-align: center;
+
+    font-size: 17px;
+
+    line-height: 2;
+
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.06);
+}
+
+
+/* =========================
+   الصور
+   ========================= */
+
+.pictures {
+
+    text-align: center;
+}
+
+.pictures img,
+.n img {
+
+    max-width: 100%;
+
+    height: auto;
+
+    margin: 15px;
+
+    padding: 5px;
+
+    background: white;
+
+    border-radius: 18px;
+
+    object-fit: cover;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.14);
+}
+
+
+/* =========================
+   الفيديو
+   ========================= */
+
+.v {
+
+    text-align: center;
+}
+
+.v video {
+
+    display: block;
+
+    width: 100%;
+
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    border: none;
+
+    border-radius: 20px;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+
+    background: #000;
+}
+
+
+/* =========================
+   الجداول
+   ========================= */
+
+table {
+
+    width: 90%;
+
+    max-width: 900px;
+
+    margin: 35px auto;
+
+    border-collapse: collapse;
+
+    background: white;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+table th,
+table td {
+
+    padding: 15px;
+
+    border: 1px solid #dfe7eb;
+
+    text-align: center;
+}
+
+table th {
+
+    background: #176b87;
+
+    color: white;
+
+    font-size: 17px;
+}
+
+table tr:nth-child(even) {
+
+    background: #f5fafc;
+}
+
+
+/* =========================
+   اختيار المدينة
+   ========================= */
+
+.n {
+
+    width: 90%;
+
+    max-width: 1100px;
+
+    margin: 30px auto;
+
+    padding: 25px;
+
+    text-align: center;
+
+    background: white;
+
+    border-radius: 22px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+
+/* أزرار المدن */
+
+.n button {
+
+    display: inline-block;
+
+    min-width: 180px;
+
+    padding: 14px 28px;
+
+    margin: 12px 14px;
+
+    border: none;
+
+    border-radius: 35px;
+
+    background: linear-gradient(
+        135deg,
+        #176b87,
+        #2a9d8f
+    );
+
+    color: white;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 15px rgba(23, 107, 135, 0.12);
+}
+
+
+/* =========================
+   أزرار التكبير
+   ========================= */
+
+.m {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    width: 90%;
+
+    max-width: 900px;
+
+    margin: 30px auto;
+
+    padding: 20px;
+
+    background: white;
+
+    border-radius: 18px;
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.m button {
+
+    min-width: 150px;
+
+    padding: 11px 24px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: #176b87;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   روابط المدن
+   ========================= */
+
+.r {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 18px;
+
+    width: 90%;
+
+    max-width: 1100px;
+
+    margin: 40px auto;
+
+    padding: 28px;
+
+    background: white;
+
+    border-radius: 22px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.r a {
+
+    display: inline-block;
+
+    min-width: 180px;
+
+    padding: 13px 24px;
+
+    background: #2a9d8f;
+
+    color: white;
+
+    border-radius: 30px;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    font-size: 17px;
+
+    font-weight: bold;
+}
+
+
+/* =========================
+   صفحة جهة الاتصال
+   ========================= */
+
+.contact-header {
+
+    width: 90%;
+
+    max-width: 900px;
+
+    margin: 45px auto 25px;
+
+    padding: 40px 25px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #123b5d,
+        #176b87,
+        #2a9d8f
+    );
+
+    border-radius: 30px;
+
+    box-shadow: 0 15px 35px rgba(18, 59, 93, 0.18);
+}
+
+.contact-header h1 {
+
+    margin: 0 0 10px;
+
+    color: white;
+
+    font-size: 38px;
+}
+
+.contact-header p {
+
+    margin: 0;
+
+    color: white;
+
+    font-size: 17px;
+}
+
+
+/* =========================
+   بطاقة الاتصال
+   ========================= */
+
+.contact-container {
+
+    width: 90%;
+
+    max-width: 850px;
+
+    margin: 30px auto 45px;
+}
+
+.contact-card {
+
+    padding: 40px;
+
+    background: white;
+
+    border-radius: 28px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.08),
+        0 3px 10px rgba(23, 107, 135, 0.06);
+}
+
+.contact-card h2 {
+
+    margin-top: 0;
+
+    margin-bottom: 15px;
+
+    color: #176b87;
+
+    font-size: 28px;
+}
+
+.contact-card .intro {
+
+    margin-bottom: 30px;
+
+    padding: 18px;
+
+    background: #f1f8fa;
+
+    border-radius: 15px;
+
+    color: #546e7a;
+
+    text-align: center;
+}
+
+
+/* =========================
+   الحقول
+   ========================= */
+
+.form-group {
+
+    margin-bottom: 23px;
+}
+
+.form-group label {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #123b5d;
+
+    font-size: 16px;
+
+    font-weight: bold;
+}
+
+.options {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 15px 25px;
+
+    padding: 15px 18px;
+
+    background: #f8fafb;
+
+    border: 1px solid #e1e8ec;
+
+    border-radius: 14px;
+}
+
+.options label {
+
+    margin: 0;
+
+    color: #455a64;
+
+    font-weight: normal;
+}
+
+
+/* =========================
+   حقول الكتابة
+   ========================= */
+
+.j input[type="text"],
+.j input[type="password"],
+.j input[type="tel"],
+.j textarea,
+.contact-card input[type="text"],
+.contact-card input[type="password"],
+.contact-card input[type="tel"],
+.contact-card textarea {
+
+    width: 100%;
+
+    padding: 14px 17px;
+
+    margin-bottom: 18px;
+
+    border: 2px solid #e1e8ec;
+
+    border-radius: 14px;
+
+    background: #f8fafb;
+
+    color: #263746;
+
+    font-family: Tahoma, Arial, sans-serif;
+
+    font-size: 16px;
+
+    outline: none;
+}
+
+
+/* =========================
+   الاختيارات
+   ========================= */
+
+.j input[type="radio"],
+.j input[type="checkbox"] {
+
+    width: 17px;
+
+    height: 17px;
+
+    accent-color: #176b87;
+
+    margin-left: 8px;
+}
+
+
+/* =========================
+   زر الإرسال
+   ========================= */
+
+.j input[type="submit"],
+.submit-btn {
+
+    display: block;
+
+    width: 100%;
+
+    padding: 15px;
+
+    margin-top: 20px;
+
+    border: none;
+
+    border-radius: 35px;
+
+    background: linear-gradient(
+        135deg,
+        #176b87,
+        #2a9d8f
+    );
+
+    color: white;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   صندوق التعليقات
+   ========================= */
+
+.t {
+
+    width: 90%;
+
+    max-width: 850px;
+
+    margin: 35px auto 50px;
+
+    padding: 0;
+
+    clear: both;
+
+    text-align: center;
+
+    position: relative;
+}
+
+.t h1 {
+
+    margin: 35px auto 25px;
+}
+
+.t textarea {
+
+    display: block;
+
+    width: 100%;
+
+    min-height: 180px;
+
+    margin: 0 auto;
+
+    padding: 18px;
+
+    border: 2px solid #dce7ed;
+
+    border-radius: 18px;
+
+    background: white;
+
+    color: #263746;
+
+    font-family: Tahoma, Arial, sans-serif;
+
+    font-size: 16px;
+
+    resize: vertical;
+
+    outline: none;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+
+/* =========================
+   البطاقات
+   ========================= */
+
+.card {
+
+    width: 90%;
+
+    max-width: 1000px;
+
+    margin: 30px auto;
+
+    padding: 30px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================
+   الفوتر
+   ========================= */
+
+footer {
+
+    margin-top: 60px;
+
+    padding: 25px;
+
+    background: #123b5d;
+
+    color: white;
+
+    text-align: center;
+
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   إلغاء جميع الحركات
+   ========================================================= */
+
+* {
+
+    animation: none !important;
+
+    transition: none !important;
+
+    scroll-behavior: auto !important;
+}
+
+
+/* منع تحرك العناصر عند الماوس */
+
+.menu a:hover,
+.n button:hover,
+.m button:hover,
+.r a:hover,
+.pictures img:hover,
+.n img:hover,
+.card:hover,
+.j input[type="submit"]:hover,
+.submit-btn:hover {
+
+    transform: none !important;
+}
+
+
+/* =========================================================
+   الشاشات المتوسطة
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .main {
+
+        width: 94%;
+
+        padding: 30px 20px;
+    }
+
+    .menu {
+
+        gap: 12px;
+
+        padding: 14px;
+    }
+
+    .menu a {
+
+        min-width: 130px;
+
+        font-size: 14px;
+    }
+
+    .n button {
+
+        margin: 10px;
+    }
+
+    table {
+
+        width: 96%;
+
+        font-size: 14px;
+    }
+
+    .contact-card,
+    .j form {
+
+        padding: 28px;
+    }
+}
+
+
+/* =========================================================
+   الجوال
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    body {
+
+        font-size: 14px;
+    }
+
+    h1 {
+
+        font-size: 27px;
+    }
+
+    h2 {
+
+        font-size: 21px;
+    }
+
+    .menu {
+
+        padding: 12px;
+
+        gap: 8px;
+    }
+
+    .menu a {
+
+        width: 100%;
+
+        min-width: 0;
+
+        margin: 2px 0;
+    }
+
+    .main,
+    .pictures,
+    .n,
+    .Q,
+    .v,
+    .r,
+    .j,
+    .t {
+
+        width: 94%;
+    }
+
+    .Services h2,
+    .pictures h2,
+    .Q h2,
+    .v h2,
+    .t h1,
+    .j h1 {
+
+        width: 90%;
+
+        min-width: 0;
+
+        font-size: 20px;
+    }
+
+
+    /* أزرار اختيار المدينة */
+
+    .n {
+
+        padding: 20px 10px;
+    }
+
+    .n button {
+
+        display: block;
+
+        width: 90%;
+
+        margin: 14px auto;
+    }
+
+
+    /* الصور */
+
+    .pictures img,
+    .n img {
+
+        width: 94%;
+
+        height: auto;
+
+        margin: 8px 0;
+    }
+
+
+    /* روابط المدن */
+
+    .r {
+
+        width: 94%;
+
+        padding: 15px;
+    }
+
+    .r a {
+
+        width: 100%;
+    }
+
+
+    /* أزرار التكبير */
+
+    .m {
+
+        width: 94%;
+    }
+
+    .m button {
+
+        width: 100%;
+    }
+
+
+    /* جهة الاتصال */
+
+    .contact-header {
+
+        width: 94%;
+
+        padding: 30px 18px;
+    }
+
+    .contact-header h1 {
+
+        font-size: 29px;
+    }
+
+    .contact-header p {
+
+        font-size: 15px;
+    }
+
+    .contact-card {
+
+        padding: 22px;
+    }
+
+
+    /* نموذج الاتصال القديم */
+
+    .j form {
+
+        padding: 22px;
+    }
+
+
+    /* الاختيارات */
+
+    .options {
+
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+
+    /* الجدول */
+
+    table {
+
+        display: block;
+
+        overflow-x: auto;
+
+        white-space: nowrap;
+    }
+
+
+    /* التعليقات */
+
+    .t {
+
+        margin-top: 35px;
+
+        margin-bottom: 40px;
+    }
+}
